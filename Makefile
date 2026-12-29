@@ -65,7 +65,7 @@ jekyllweb: stageweb
 	cd $(WEBSITE_DIR) && bundle exec jekyll server
 
 pushweb: stageweb
-	git -C $(WEBSITE_DIR) add $(WEBSITE_MD) $(WEBSITE_DATE)
+	git -C $(WEBSITE_DIR) add -A
 	git -C $(WEBSITE_DIR) commit -m "Update cv."
 	git -C $(WEBSITE_DIR) push
 
